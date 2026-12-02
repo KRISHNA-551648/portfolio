@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Data Analyst Portfolio — SQL, Python, Excel, and Power BI analytics, dashboards, and data storytelling." />
+  <title>Krishna Rai | Data Analyst Portfolio</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Boxicons for clean UI & social icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- EDITABLE: Brand / Logo -->
+      <a href="#hero" class="brand-logo">
+        <span class="brand-accent">&lt;/&gt;</span> Krishna<span>.</span>Data
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- EDITABLE: Replace href with your actual resume path -->
+        <a href="resume.pdf" download="Krishna_Rai_Data_Analyst_Resume.pdf" class="btn btn-primary btn-sm">
+          <i class="bx bx-download"></i> Resume
+        </a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu" aria-expanded="false">
+          <i class="bx bx-menu"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="hero">
+      <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+      <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot"></span>
+            <!-- EDITABLE: Availability status -->
+            Open to Data Analyst Opportunities
+          </div>
+
+          <!-- EDITABLE: Name & Headline -->
+          <h1 class="hero-title">
+            Hi, I’m <span class="gradient-text">Krishna Rai</span>
+          </h1>
+          <h2 class="hero-role">
+            Data Analyst turning raw data into <span id="typed-role" class="accent-text"></span><span class="cursor">|</span>
+          </h2>
+
+          <!-- EDITABLE: Hero summary -->
+          <p class="hero-description">
+            Detail-oriented Data Analyst skilled in <strong>SQL</strong>, <strong>Python</strong>, <strong>Excel</strong>, and <strong>Power BI</strong>.
+            I build automated data pipelines, executive dashboards, and actionable insights that drive revenue growth and operational efficiency.
+          </p>
+
+          <!-- Action Buttons: GitHub, LinkedIn, Download Resume -->
+          <div class="hero-buttons">
+            <!-- EDITABLE: Replace href with your resume file path -->
+            <a href="resume.pdf" download="Krishna_Rai_Data_Analyst_Resume.pdf" class="btn btn-primary">
+              <i class="bx bx-download"></i> Download Resume
+            </a>
+            <!-- EDITABLE: Replace with your GitHub URL -->
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="bx bxl-github"></i> GitHub
+            </a>
+            <!-- EDITABLE: Replace with your LinkedIn URL -->
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <i class="bx bxl-linkedin-square"></i> LinkedIn
+            </a>
+          </div>
+
+          <!-- EDITABLE: Quick KPI / Recruiter highlights -->
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <span class="metric-value">15+</span>
+              <span class="metric-label">BI Dashboards Built</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">40%</span>
+              <span class="metric-label">Reporting Time Saved</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value">1M+</span>
+              <span class="metric-label">Rows Modeled &amp; Cleaned</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Container -->
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <!-- EDITABLE: Replace src with your uploaded professional profile photo -->
+            <img
+              src="19e1ec04-4efc-424b-b114-2995f6d87255.jpg"
+              alt="Krishna Rai— Data Analyst portrait"
+              class="profile-img"
+            />
+          </div>
+          <div class="floating-tag tag-top">
+            <i class="bx bx-data"></i> SQL &bull; Python
+          </div>
+          <div class="floating-tag tag-bottom">
+            <i class="bx bx-bar-chart-alt-2"></i> Power BI &bull; Excel
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Bridging Data &amp; Business Decisions</h2>
+          <p class="section-subtitle">
+            Translating complex datasets into clear, measurable strategies for stakeholders.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text card reveal">
+            <!-- EDITABLE: About paragraphs -->
+            <p>
+              I’m a Data Analyst with a strong foundation in statistical analysis, relational databases, and business intelligence.
+              I enjoy digging into messy datasets, uncovering hidden patterns, and presenting findings that leadership can act on immediately.
+            </p>
+            <p>
+              Whether writing optimized SQL queries, automating repetitive data cleaning in Python, designing financial models in Excel,
+              or crafting interactive Power BI reports, my focus is always on <strong>accuracy, clarity, and business impact</strong>.
+            </p>
+          </div>
+
+          <div class="about-highlights reveal">
+            <!-- EDITABLE: Highlight cards -->
+            <div class="highlight-card">
+              <i class="bx bx-search-alt-2 highlight-icon"></i>
+              <div>
+                <h3>Insight-Driven Problem Solving</h3>
+                <p>Identifying churn drivers, sales bottlenecks, and growth opportunities through structured exploratory analysis.</p>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <i class="bx bx-cog highlight-icon"></i>
+              <div>
+                <h3>Workflow Automation</h3>
+                <p>Replacing manual spreadsheet routines with reproducible Python scripts, SQL views, and scheduled refreshes.</p>
+              </div>
+            </div>
+            <div class="highlight-card">
+              <i class="bx bx-line-chart highlight-icon"></i>
+              <div>
+                <h3>Executive Storytelling</h3>
+                <p>Designing intuitive dashboards with clear KPIs so non-technical teams grasp the story in seconds.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Core Technical Stack</span>
+          <h2 class="section-title">Data Analytics Skills</h2>
+          <p class="section-subtitle">
+            Hands-on proficiency across querying, scripting, spreadsheet modeling, and BI visualization.
+          </p>
+        </div>
+
+        <!-- 4 Core Skill Pillars: SQL, Python, Excel, Power BI -->
+        <div class="skills-grid">
+          <!-- SQL -->
+          <article class="skill-card card reveal">
+            <div class="skill-header">
+              <div class="skill-icon-box"><i class="bx bxs-data"></i></div>
+              <div>
+                <h3 class="skill-name">SQL</h3>
+                <span class="skill-level">Advanced</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Complex joins, CTEs, window functions, aggregations, query optimization, and relational schema design.
+            </p>
+            <div class="skill-bar" data-progress="92">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <div class="skill-tags">
+              <span>PostgreSQL</span>
+              <span>MySQL</span>
+              <span>CTEs &amp; Windows</span>
+            </div>
+          </article>
+
+          <!-- Python -->
+          <article class="skill-card card reveal">
+            <div class="skill-header">
+              <div class="skill-icon-box"><i class="bx bxl-python"></i></div>
+              <div>
+                <h3 class="skill-name">Python</h3>
+                <span class="skill-level">Intermediate–Advanced</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Data wrangling, exploratory data analysis (EDA), statistical testing, automation scripts, and visual charts.
+            </p>
+            <div class="skill-bar" data-progress="86">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <div class="skill-tags">
+              <span>Pandas</span>
+              <span>NumPy</span>
+              <span>Matplotlib / Seaborn</span>
+            </div>
+          </article>
+
+          <!-- Excel -->
+          <article class="skill-card card reveal">
+            <div class="skill-header">
+              <div class="skill-icon-box"><i class="bx bx-spreadsheet"></i></div>
+              <div>
+                <h3 class="skill-name">Excel</h3>
+                <span class="skill-level">Advanced</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Dynamic formulas, PivotTables, Power Query data cleaning, scenario modeling, and executive summary sheets.
+            </p>
+            <div class="skill-bar" data-progress="94">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <div class="skill-tags">
+              <span>XLOOKUP &amp; INDEX/MATCH</span>
+              <span>Power Query</span>
+              <span>PivotTables</span>
+            </div>
+          </article>
+
+          <!-- Power BI -->
+          <article class="skill-card card reveal">
+            <div class="skill-header">
+              <div class="skill-icon-box"><i class="bx bx-pie-chart-alt-2"></i></div>
+              <div>
+                <h3 class="skill-name">Power BI</h3>
+                <span class="skill-level">Advanced</span>
+              </div>
+            </div>
+            <p class="skill-desc">
+              Star-schema data modeling, DAX measures, drill-through reports, row-level security, and interactive KPIs.
+            </p>
+            <div class="skill-bar" data-progress="90">
+              <div class="skill-bar-fill"></div>
+            </div>
+            <div class="skill-tags">
+              <span>DAX</span>
+              <span>Data Modeling</span>
+              <span>Power Query</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION (6 CARDS) ==================== -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfolio Showcase</span>
+          <h2 class="section-title">Featured Data Projects</h2>
+          <p class="section-subtitle">
+            Six end-to-end analytics projects featuring real dashboards, scripts, and business outcomes.
+          </p>
+        </div>
+
+        <!-- Optional Category Filter Buttons -->
+        <div class="filter-bar reveal" role="group" aria-label="Filter projects by tool">
+          <button class="filter-btn active" data-filter="all">All (6)</button>
+          <button class="filter-btn" data-filter="Power BI">Power BI</button>
+          <button class="filter-btn" data-filter="Tableu">Tableu</button>
+          <button class="filter-btn" data-filter="Python">Python</button>
+          <button class="filter-btn" data-filter="Excel">Excel</button>
+        </div>
+
+        <!-- 6 Project Cards Grid -->
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- PROJECT 1 -->
+          <article class="project-card card reveal" data-tools="Excel">
+            <div class="project-image-wrap">
+              <!-- EDITABLE: Project 1 Screenshot -->
+              <img src="f97e0788-21f4-4155-be3b-cf067dc84725.jpg"assets/" alt="Sales & Revenue Performance Dashboard screenshot" class="project-img" />
+              <span class="project-badge">Power BI &bull; SQL</span>
+            </div>
+            <div class="project-body">
+              <!-- EDITABLE: Project 1 Title -->
+              <h3 class="project-title">Sales &amp; Revenue Performance Dashboard</h3>
+              <!-- EDITABLE: Project 1 Description -->
+              <p class="project-desc">
+                Built an interactive executive dashboard tracking regional revenue, profit margins, and YoY growth across 12 product lines using SQL views and DAX time-intelligence measures.
+              </p>
+              <div class="project-footer">
+                <span class="project-impact"><i class="bx bx-trending-up"></i> +18% margin visibility</span>
+                <!-- EDITABLE: Project link -->
+                <a href="https://github.com/yourusername/sales-revenue-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Case Study <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2 -->
+          <article class="project-card card reveal" data-tools="Excel">
+            <div class="project-image-wrap">
+              <!-- EDITABLE: Project 2 Screenshot -->
+              <img src="p2.jpg" alt="Customer Churn Prediction & Retention Analysis screenshot" class="project-img" />
+              <span class="project-badge">Python</span>
+            </div>
+            <div class="project-body">
+              <!-- EDITABLE: Project 2 Title -->
+              <h3 class="project-title">Customer Churn &amp; Retention Analysis</h3>
+              <!-- EDITABLE: Project 2 Description -->
+              <p class="project-desc">
+                Analyzed subscription usage logs and billing cohorts in Python (Pandas, Seaborn) to pinpoint early churn signals and segment high-risk accounts for targeted retention campaigns.
+              </p>
+              <div class="project-footer">
+                <span class="project-impact"><i class="bx bx-trending-up"></i> Identified top 3 churn drivers</span>
+                <a href="https://github.com/yourusername/customer-churn-analysis" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Case Study <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3 -->
+          <article class="project-card card reveal" data-tools="power bi">
+            <div class="project-image-wrap">
+              <!-- EDITABLE: Project 3 Screenshot -->
+              <img src="assets/project-3.png" alt="Supply Chain & Inventory Optimization screenshot" class="project-img" />
+              <span class="project-badge">SQL &bull; Excel</span>
+            </div>
+            <div class="project-body">
+              <!-- EDITABLE: Project 3 Title -->
+              <h3 class="project-title">Supply Chain &amp; Inventory Tracker</h3>
+              <!-- EDITABLE: Project 3 Description -->
+              <p class="project-desc">
+                Combined SQL reorder-point queries with a dynamic Excel model to monitor stockouts, supplier lead times, and safety stock thresholds across five fulfillment warehouses.
+              </p>
+              <div class="project-footer">
+                <span class="project-impact"><i class="bx bx-trending-up"></i> Reduced stockouts by 24%</span>
+                <a href="https://github.com/yourusername/supply-chain-inventory" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Case Study <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 4 -->
+          <article class="project-card card reveal" data-tools="Power BI">
+            <div class="project-image-wrap">
+              <!-- EDITABLE: Project 4 Screenshot -->
+              <img src="assets/project-4.png" alt="Marketing Campaign ROI & Funnel Analytics screenshot" class="project-img" />
+              <span class="project-badge">Power BI</span>
+            </div>
+            <div class="project-body">
+              <!-- EDITABLE: Project 4 Title -->
+              <h3 class="project-title">Marketing Funnel &amp; Campaign ROI</h3>
+              <!-- EDITABLE: Project 4 Description -->
+              <p class="project-desc">
+                Designed a multi-page Power BI funnel report comparing CAC, ROAS, conversion rates, and channel attribution across paid search, social, and email campaigns.
+              </p>
+              <div class="project-footer">
+                <span class="project-impact"><i class="bx bx-trending-up"></i> Reallocated 15% ad spend</span>
+                <a href="https://github.com/yourusername/marketing-roi-dashboard" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Case Study <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 5 -->
+          <article class="project-card card reveal" data-tools="Excel">
+            <div class="project-image-wrap">
+              <!-- EDITABLE: Project 5 Screenshot -->
+              <img src="assets/project-5.png" alt="E-Commerce Basket & Cohort Analysis screenshot" class="project-img" />
+              <span class="project-badge">SQL &bull; Python</span>
+            </div>
+            <div class="project-body">
+              <!-- EDITABLE: Project 5 Title -->
+              <h3 class="project-title">E-Commerce Cohort &amp; Basket Analysis</h3>
+              <!-- EDITABLE: Project 5 Description -->
+              <p class="project-desc">
+                Queried transactional order histories with SQL window functions and visualized monthly repeat-purchase cohorts and frequently bought-together categories in Python.
+              </p>
+              <div class="project-footer">
+                <span class="project-impact"><i class="bx bx-trending-up"></i> +12% repeat order rate</span>
+                <a href="https://github.com/yourusername/ecommerce-cohort-analysis" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Case Study <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 6 -->
+          <article class="project-card card reveal" data-tools="Excel">
+            <div class="project-image-wrap">
+              <!-- EDITABLE: Project 6 Screenshot -->
+              <img src="assets/project-6.png" alt="Financial Expense & Budget Variance Model screenshot" class="project-img" />
+              <span class="project-badge">Excel &bull; Power BI</span>
+            </div>
+            <div class="project-body">
+              <!-- EDITABLE: Project 6 Title -->
+              <h3 class="project-title">Budget vs. Actuals Financial Model</h3>
+              <!-- EDITABLE: Project 6 Description -->
+              <p class="project-desc">
+                Automated monthly department expense reconciliations using Excel Power Query and paired them with a Power BI variance dashboard highlighting budget overruns early.
+              </p>
+              <div class="project-footer">
+                <span class="project-impact"><i class="bx bx-trending-up"></i> 6 hrs/week saved</span>
+                <a href="https://github.com/yourusername/budget-variance-model" target="_blank" rel="noopener noreferrer" class="project-link">
+                  View Case Study <i class="bx bx-right-arrow-alt"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">
+            Quantitative training in statistics, data systems, and analytical problem solving.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- EDITABLE: Education Entry 1 -->
+          <div class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">2020 – 2024</span>
+              <span class="timeline-location"><i class="bx bx-map"></i> City, Country</span>
+            </div>
+            <h3 class="timeline-title">Bachelor of Science in Data Science / Statistics / Business Analytics</h3>
+            <p class="timeline-org">University Name Here</p>
+            <p class="timeline-desc">
+              Relevant coursework: Database Management Systems, Probability &amp; Statistics, Data Visualization, Econometrics, and Applied Python Programming.
+            </p>
+          </div>
+
+          <!-- EDITABLE: Education Entry 2 (Optional) -->
+          <div class="timeline-item card reveal">
+            <div class="timeline-meta">
+              <span class="timeline-date">Capstone Highlight</span>
+              <span class="timeline-location"><i class="bx bx-award"></i> Honors / Distinction</span>
+            </div>
+            <h3 class="timeline-title">Senior Analytics Capstone Project</h3>
+            <p class="timeline-org">Department of Analytics &amp; Information Systems</p>
+            <p class="timeline-desc">
+              Cleaned and analyzed multi-source operational data to build an end-to-end forecasting and reporting prototype presented to faculty and industry mentors.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section class="section certifications-section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-subtitle">
+            Verified credentials validating core analytics, BI, and database competencies.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <!-- EDITABLE: Certification 1 -->
+          <article class="cert-card card reveal">
+            <div class="cert-top">
+              <i class="bx bx-certification cert-icon"></i>
+              <span class="cert-year">2025</span>
+            </div>
+            <h3 class="cert-title">Microsoft Certified: Power BI Data Analyst Associate (PL-300)</h3>
+            <p class="cert-issuer">Microsoft</p>
+            <p class="cert-desc">Covers data preparation, star-schema modeling, DAX calculations, report design, and governance.</p>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="cert-link">
+              Credential Link <i class="bx bx-link-external"></i>
+            </a>
+          </article>
+
+          <!-- EDITABLE: Certification 2 -->
+          <article class="cert-card card reveal">
+            <div class="cert-top">
+              <i class="bx bx-certification cert-icon"></i>
+              <span class="cert-year">2024</span>
+            </div>
+            <h3 class="cert-title">Google Data Analytics Professional Certificate</h3>
+            <p class="cert-issuer">Google / Coursera</p>
+            <p class="cert-desc">Practical training in data cleaning, SQL queries, spreadsheets, R/Python basics, and BI storytelling.</p>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="cert-link">
+              Credential Link <i class="bx bx-link-external"></i>
+            </a>
+          </article>
+
+          <!-- EDITABLE: Certification 3 -->
+          <article class="cert-card card reveal">
+            <div class="cert-top">
+              <i class="bx bx-certification cert-icon"></i>
+              <span class="cert-year">2024</span>
+            </div>
+            <h3 class="cert-title">SQL for Data Science &amp; Analytics</h3>
+            <p class="cert-issuer">Issuing Platform / Institution</p>
+            <p class="cert-desc">Focused on multi-table joins, subqueries, window functions, and analytical reporting on large tables.</p>
+            <a href="#" target="_blank" rel="noopener noreferrer" class="cert-link">
+              Credential Link <i class="bx bx-link-external"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let’s Connect</h2>
+          <p class="section-subtitle">
+            Interested in hiring a Data Analyst or collaborating on an analytics project? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Contact Info Card -->
+          <div class="contact-info card reveal">
+            <h3>Contact Information</h3>
+            <p class="contact-sub">
+              Available for full-time Data Analyst roles, contract analytics work, and technical interviews.
+            </p>
+
+            <!-- EDITABLE: Email, Location, Social Links -->
+            <ul class="contact-list">
+              <li>
+                <i class="bx bx-envelope"></i>
+                <div>
+                  <span>Email</span>
+                  <a href="mailto:Krishna.Rai.analytics@example.com">alex.morgan.analytics@example.com</a>
+                </div>
+              </li>
+              <li>
+                <i class="bx bx-map-pin"></i>
+                <div>
+                  <span>Location</span>
+                  <strong>Gurugram, India (Open to Remote / Hybrid / Relocation)</strong>
+                </div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <i class="bx bxl-github"></i> GitHub
+              </a>
+              <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <i class="bx bxl-linkedin-square"></i> LinkedIn
+              </a>
+              <a href="resume.pdf" download="Krishna Rai_Data_Analyst_Resume.pdf" class="social-pill">
+                <i class="bx bx-download"></i> Resume
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Krishna Rai" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="rrai551648@gmail.com" required />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Data Analyst Role Opportunity" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Share details about the role, team, or project..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <i class="bx bx-send"></i> Send Message
+            </button>
+
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <!-- EDITABLE: Footer text -->
+      <p>&copy; <span id="year"></span> Krishna Rai. Built for Data Analytics &amp; Business Intelligence.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
